@@ -2,8 +2,8 @@
   "acavalores": {
     "entity_name": "ACA Valores",
     "url": "https://www.acavaloresfal.com.ar/",
-    "last_success": "2026-12-10T04:27:57.902869-03:00",
-    "last_success_formatted": "10/12/2026 04:27 ART",
+    "last_success": "2026-12-10T09:12:18.676992-03:00",
+    "last_success_formatted": "10/12/2026 09:12 ART",
     "hash": "8ecbba791c0bdc97b8e2a367d2e41f2bb69043634286bbad10e296aa65bfe876",
     "status": "ONLINE",
     "pending_retry": false
@@ -11,8 +11,8 @@
   "allaria": {
     "entity_name": "Allaria",
     "url": "https://www.allaria.com.ar/",
-    "last_success": "2026-12-10T04:27:57.902869-03:00",
-    "last_success_formatted": "10/12/2026 04:27 ART",
+    "last_success": "2026-12-10T09:12:18.676992-03:00",
+    "last_success_formatted": "10/12/2026 09:12 ART",
     "hash": "300f7cfeb7252bd26f153fd3bf6f5ae40426ffbfb8548631a04104d7df139b3d",
     "status": "ONLINE",
     "pending_retry": false
@@ -20,8 +20,8 @@
   "balanz": {
     "entity_name": "Balanz",
     "url": "https://www.balanz.com/",
-    "last_success": "2026-12-10T04:27:57.902869-03:00",
-    "last_success_formatted": "10/12/2026 04:27 ART",
+    "last_success": "2026-12-10T09:12:18.676992-03:00",
+    "last_success_formatted": "10/12/2026 09:12 ART",
     "hash": "1eaf5c5bf861c150a667698eb695e1d0309b3604899bb28ea8aa67f26bf2af46",
     "status": "ONLINE",
     "pending_retry": false
@@ -39,8 +39,8 @@
   "galicia": {
     "entity_name": "Galicia",
     "url": "https://www.galicia.ar/empresas",
-    "last_success": "2026-12-10T04:27:57.902869-03:00",
-    "last_success_formatted": "10/12/2026 04:27 ART",
+    "last_success": "2026-12-10T09:12:18.676992-03:00",
+    "last_success_formatted": "10/12/2026 09:12 ART",
     "hash": "fc225629890e374954d307e7d8ded570bf5b3ab5ac8d4c5020ee1f866a334c27",
     "status": "ONLINE",
     "pending_retry": false
@@ -48,8 +48,8 @@
   "nacion": {
     "entity_name": "Banco Nación",
     "url": "https://www.bna.com.ar/Empresas",
-    "last_success": "2026-12-10T04:27:57.902869-03:00",
-    "last_success_formatted": "10/12/2026 04:27 ART",
+    "last_success": "2026-12-10T09:12:18.676992-03:00",
+    "last_success_formatted": "10/12/2026 09:12 ART",
     "hash": "37d5d5eff9fcb661495dd65b8bac5209515480887dfd00c9d0d3a3d5ce29f998",
     "status": "ONLINE",
     "pending_retry": false
@@ -57,8 +57,8 @@
   "provincia": {
     "entity_name": "Banco Provincia",
     "url": "https://www.bancoprovincia.com.ar/",
-    "last_success": "2026-12-10T04:27:57.902869-03:00",
-    "last_success_formatted": "10/12/2026 04:27 ART",
+    "last_success": "2026-12-10T09:12:18.676992-03:00",
+    "last_success_formatted": "10/12/2026 09:12 ART",
     "hash": "e6b5e4f94ff28988988b1e85ee9490414d2b01d3f64325e7704f2f6a22cfeba9",
     "status": "ONLINE",
     "pending_retry": false
@@ -66,8 +66,8 @@
   "credicoop": {
     "entity_name": "Banco Credicoop",
     "url": "https://www.bancocredicoop.coop/empresas",
-    "last_success": "2026-12-10T04:27:57.902869-03:00",
-    "last_success_formatted": "10/12/2026 04:27 ART",
+    "last_success": "2026-12-10T09:12:18.676992-03:00",
+    "last_success_formatted": "10/12/2026 09:12 ART",
     "hash": "9477a0329ec51370bd6fe19e9dc1f94948e955257d730e4687259f3bc0682c81",
     "status": "ONLINE",
     "pending_retry": false
@@ -75,8 +75,8 @@
   "macro": {
     "entity_name": "Banco Macro",
     "url": "https://www.macro.com.ar/empresas",
-    "last_success": "2026-12-10T04:27:57.902869-03:00",
-    "last_success_formatted": "10/12/2026 04:27 ART",
+    "last_success": "2026-12-10T09:12:18.676992-03:00",
+    "last_success_formatted": "10/12/2026 09:12 ART",
     "hash": "86cd50ef2999e594c3248d1f01cb60f9c408a5ae803e0a6e55d4e40b2cdaf76d",
     "status": "ONLINE",
     "pending_retry": false
@@ -84,17 +84,17 @@
   "icbc": {
     "entity_name": "ICBC",
     "url": "https://www.icbc.com.ar/empresas",
-    "last_success": "2026-12-10T04:27:57.902869-03:00",
-    "last_success_formatted": "10/12/2026 04:27 ART",
-    "hash": "b735985813f2ce27c3e8fea92bba97028c9d9b66c0e82c93f370c3865518e7c9",
+    "last_success": "2026-12-10T09:12:18.676992-03:00",
+    "last_success_formatted": "10/12/2026 09:12 ART",
+    "hash": "a13493dbac0d1220651631301f303551e3273b5bf674640a440792158b96f054",
     "status": "ONLINE",
     "pending_retry": false
   },
   "hipotecario": {
     "entity_name": "Banco Hipotecario",
     "url": "https://www.hipotecario.com.ar/empresas/",
-    "last_success": "2026-12-10T04:27:57.902869-03:00",
-    "last_success_formatted": "10/12/2026 04:27 ART",
+    "last_success": "2026-12-10T09:12:18.676992-03:00",
+    "last_success_formatted": "10/12/2026 09:12 ART",
     "hash": "6179cf481bd43378809c2d4407e33ddbe49fecb4d8a826fbe84648df242a1d3e",
     "status": "ONLINE",
     "pending_retry": false
@@ -102,27 +102,27 @@
   "toronto": {
     "entity_name": "Toronto Trust",
     "url": "https://www.torontotrust.com.ar/",
-    "last_success": "2026-12-10T04:27:57.902869-03:00",
-    "last_success_formatted": "10/12/2026 04:27 ART",
-    "hash": "c109b58e690a37de9efca30e32a8e6575bc11268b8af9ce1916b0470316463a0",
+    "last_success": "2026-12-10T09:12:18.676992-03:00",
+    "last_success_formatted": "10/12/2026 09:12 ART",
+    "hash": "4d205f5e839680184c2317ed49ccec38575fdc1268773ade80cfb5c9cda093ca",
     "status": "ONLINE",
     "pending_retry": false
   },
   "compass": {
     "entity_name": "Compass Group",
     "url": "https://www.cgcompass.com/",
-    "last_success": "2026-12-10T04:27:57.902869-03:00",
-    "last_success_formatted": "10/12/2026 04:27 ART",
-    "hash": "09ffcb530cfe41024a85be25048d6dbe157a03958570525111028bb06afb2a27",
+    "last_success": "2026-12-10T09:12:18.676992-03:00",
+    "last_success_formatted": "10/12/2026 09:12 ART",
+    "hash": "0a78a9b1e143a83fc8fed6a7823215233b7902d7fd926bd8bdbda5b30e077ec3",
     "status": "ONLINE",
     "pending_retry": false
   },
   "consultatio": {
     "entity_name": "Consultatio / One 618",
     "url": "https://www.consultatioasset.com.ar/",
-    "last_success": "2026-12-10T04:27:57.902869-03:00",
-    "last_success_formatted": "10/12/2026 04:27 ART",
-    "hash": "4a745bcefe92db0719694ffd1ebb15ab110a0ec3d92b110011e3047e33699bc9",
+    "last_success": "2026-12-10T09:12:18.676992-03:00",
+    "last_success_formatted": "10/12/2026 09:12 ART",
+    "hash": "b235ec5571bed9d7d2099e8292b04a3474635e1f1cd08cbed768fef824180444",
     "status": "ONLINE",
     "pending_retry": false
   },
@@ -149,8 +149,8 @@
   "iol": {
     "entity_name": "IOL InvertirOnline",
     "url": "https://invertironline.com/",
-    "last_success": "2026-12-10T04:27:57.902869-03:00",
-    "last_success_formatted": "10/12/2026 04:27 ART",
+    "last_success": "2026-12-10T09:12:18.676992-03:00",
+    "last_success_formatted": "10/12/2026 09:12 ART",
     "hash": "06361e32e0d907db32ce58f47963b62665581db178b1ffbce4c7faf35ea65d43",
     "status": "ONLINE",
     "pending_retry": false
@@ -158,8 +158,8 @@
   "bullmarket": {
     "entity_name": "Bull Market Brokers",
     "url": "https://www.bullmarketbrokers.com/",
-    "last_success": "2026-12-10T04:27:57.902869-03:00",
-    "last_success_formatted": "10/12/2026 04:27 ART",
+    "last_success": "2026-12-10T09:12:18.676992-03:00",
+    "last_success_formatted": "10/12/2026 09:12 ART",
     "hash": "505b29f29c8800ed35429ea7f79cbb08cfab10a22d043f559774fe04efab5a74",
     "status": "ONLINE",
     "pending_retry": false
@@ -167,8 +167,8 @@
   "ppi": {
     "entity_name": "PPI",
     "url": "https://www.portfoliopersonal.com/",
-    "last_success": "2026-12-10T04:27:57.902869-03:00",
-    "last_success_formatted": "10/12/2026 04:27 ART",
+    "last_success": "2026-12-10T09:12:18.676992-03:00",
+    "last_success_formatted": "10/12/2026 09:12 ART",
     "hash": "0c1acd3f294f23a653672814518274fb131cb97f4cfe7f03367bf134c48f5e3e",
     "status": "ONLINE",
     "pending_retry": false
@@ -176,18 +176,17 @@
   "sbs": {
     "entity_name": "SBS Fondos",
     "url": "https://gruposbs.com/",
-    "last_success": "2026-12-08T20:17:08.215218-03:00",
-    "last_success_formatted": "08/12/2026 20:17 ART",
+    "last_success": "2026-12-10T09:12:18.676992-03:00",
+    "last_success_formatted": "10/12/2026 09:12 ART",
     "hash": "d383f94665e1f19a55700209199b053c99dc96f5d64d2a34572f717055710370",
     "status": "ONLINE",
-    "pending_retry": true,
-    "last_error": "HTTPError 403"
+    "pending_retry": false
   },
   "ciudad": {
     "entity_name": "Banco Ciudad",
     "url": "https://www.bancociudad.com.ar/empresas/",
-    "last_success": "2026-12-10T04:27:57.902869-03:00",
-    "last_success_formatted": "10/12/2026 04:27 ART",
+    "last_success": "2026-12-10T09:12:18.676992-03:00",
+    "last_success_formatted": "10/12/2026 09:12 ART",
     "hash": "8b17d0bc59442cd14f8828d07118d1f7a887ce6cfeedfb40a2a5ef96c3231d06",
     "status": "ONLINE",
     "pending_retry": false
@@ -195,8 +194,8 @@
   "bancor": {
     "entity_name": "Bancor",
     "url": "https://www.bancor.com.ar/",
-    "last_success": "2026-12-10T04:27:57.902869-03:00",
-    "last_success_formatted": "10/12/2026 04:27 ART",
+    "last_success": "2026-12-10T09:12:18.676992-03:00",
+    "last_success_formatted": "10/12/2026 09:12 ART",
     "hash": "db79d1ed5732b1c5f54ff6909ed012d367becd7f6aff0365856f790b98cd6768",
     "status": "ONLINE",
     "pending_retry": false
@@ -204,8 +203,8 @@
   "supervielle": {
     "entity_name": "Banco Supervielle",
     "url": "https://www.supervielle.com.ar/empresas",
-    "last_success": "2026-12-10T04:27:57.902869-03:00",
-    "last_success_formatted": "10/12/2026 04:27 ART",
+    "last_success": "2026-12-10T09:12:18.676992-03:00",
+    "last_success_formatted": "10/12/2026 09:12 ART",
     "hash": "5ab08fb4b935bbaba1b8e2643e174052601ab4123f125870cece1352283d4590",
     "status": "ONLINE",
     "pending_retry": false
@@ -213,9 +212,9 @@
   "cocos": {
     "entity_name": "Cocos",
     "url": "https://www.cocos.capital/",
-    "last_success": "2026-12-10T04:27:57.902869-03:00",
-    "last_success_formatted": "10/12/2026 04:27 ART",
-    "hash": "5961718c2c182fafffd417794e0161e50c74bb17b8131845b9be77cc718afb5a",
+    "last_success": "2026-12-10T09:12:18.676992-03:00",
+    "last_success_formatted": "10/12/2026 09:12 ART",
+    "hash": "1c61f21e4d13e5b187a14ae71cf1015a8f83b23126bb38806cfa5ac79d9ebc1d",
     "status": "ONLINE",
     "pending_retry": false
   }
