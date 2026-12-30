@@ -1,191 +1,5 @@
 [
   {
-    "timestamp": "2026-12-26T18:34:25.196223-03:00",
-    "timestamp_formatted": "26/12/2026 18:34 ART",
-    "entity_id": "cocos",
-    "entity_name": "Cocos",
-    "url": "https://www.cocos.capital/",
-    "event": "OFERTA_ACTUALIZADA",
-    "details": "Modificación detectada en el contenido web.",
-    "previous_hash": "181c91e59767",
-    "new_hash": "1de9de072f82"
-  },
-  {
-    "timestamp": "2026-12-26T18:34:25.196223-03:00",
-    "timestamp_formatted": "26/12/2026 18:34 ART",
-    "entity_id": "balanz",
-    "entity_name": "Balanz",
-    "url": "https://balanz.com/corporativo/",
-    "event": "SITIO_NO_DISPONIBLE",
-    "details": "Error de conexión: HTTPError 400. Programado para reintento en el próximo turno.",
-    "pending_retry": true
-  },
-  {
-    "timestamp": "2026-12-26T18:34:25.196223-03:00",
-    "timestamp_formatted": "26/12/2026 18:34 ART",
-    "entity_id": "bancodelsol",
-    "entity_name": "Banco del Sol",
-    "url": "https://bancodelsol.com/empresas",
-    "event": "SITIO_NO_DISPONIBLE",
-    "details": "Error de conexión: HTTPError 403. Programado para reintento en el próximo turno.",
-    "pending_retry": true
-  },
-  {
-    "timestamp": "2026-12-26T18:34:25.196223-03:00",
-    "timestamp_formatted": "26/12/2026 18:34 ART",
-    "entity_id": "bbva",
-    "entity_name": "BBVA",
-    "url": "https://www.bbva.com.ar/empresas.html",
-    "event": "SITIO_NO_DISPONIBLE",
-    "details": "Error de conexión: HTTPError 403. Programado para reintento en el próximo turno.",
-    "pending_retry": true
-  },
-  {
-    "timestamp": "2026-12-26T18:34:25.196223-03:00",
-    "timestamp_formatted": "26/12/2026 18:34 ART",
-    "entity_id": "provincia",
-    "entity_name": "Banco Provincia",
-    "url": "https://www.provinciafondos.com.ar/",
-    "event": "OFERTA_ACTUALIZADA",
-    "details": "Modificación detectada en el contenido web.",
-    "previous_hash": "e6b5e4f94ff2",
-    "new_hash": "442462323681"
-  },
-  {
-    "timestamp": "2026-12-26T18:34:25.196223-03:00",
-    "timestamp_formatted": "26/12/2026 18:34 ART",
-    "entity_id": "patagonia",
-    "entity_name": "Banco Patagonia",
-    "url": "https://www.lombardfondos.com.ar/",
-    "event": "SITIO_NO_DISPONIBLE",
-    "details": "Error de conexión: <urlopen error [Errno -2] Name or service not know. Programado para reintento en el próximo turno.",
-    "pending_retry": true
-  },
-  {
-    "timestamp": "2026-12-26T18:34:25.196223-03:00",
-    "timestamp_formatted": "26/12/2026 18:34 ART",
-    "entity_id": "icbc",
-    "entity_name": "ICBC",
-    "url": "https://www.icbc.com.ar/empresas",
-    "event": "OFERTA_ACTUALIZADA",
-    "details": "Modificación detectada en el contenido web.",
-    "previous_hash": "662b8a3950ba",
-    "new_hash": "3977ac111bed"
-  },
-  {
-    "timestamp": "2026-12-26T18:34:25.196223-03:00",
-    "timestamp_formatted": "26/12/2026 18:34 ART",
-    "entity_id": "coinag",
-    "entity_name": "Banco Coinag",
-    "url": "https://www.bancocoinag.com/empresas",
-    "event": "SITIO_NO_DISPONIBLE",
-    "details": "Error de conexión: HTTPError 403. Programado para reintento en el próximo turno.",
-    "pending_retry": true
-  },
-  {
-    "timestamp": "2026-12-26T18:34:25.196223-03:00",
-    "timestamp_formatted": "26/12/2026 18:34 ART",
-    "entity_id": "santander",
-    "entity_name": "Banco Santander",
-    "url": "https://www.santanderassetmanagement.com.ar/",
-    "event": "SITIO_NO_DISPONIBLE",
-    "details": "Error de conexión: <urlopen error [Errno -2] Name or service not know. Programado para reintento en el próximo turno.",
-    "pending_retry": true
-  },
-  {
-    "timestamp": "2026-12-26T18:34:25.196223-03:00",
-    "timestamp_formatted": "26/12/2026 18:34 ART",
-    "entity_id": "sbs",
-    "entity_name": "SBS Fondos",
-    "url": "https://sbsfondos.com/",
-    "event": "SITIO_NO_DISPONIBLE",
-    "details": "Error de conexión: HTTPError 403. Programado para reintento en el próximo turno.",
-    "pending_retry": true
-  },
-  {
-    "timestamp": "2026-12-26T18:34:25.196223-03:00",
-    "timestamp_formatted": "26/12/2026 18:34 ART",
-    "entity_id": "adcap",
-    "entity_name": "Adcap Asset Management",
-    "url": "https://adcapassetmanagement.com.ar/",
-    "event": "SITIO_NO_DISPONIBLE",
-    "details": "Error de conexión: <urlopen error [Errno -2] Name or service not know. Programado para reintento en el próximo turno.",
-    "pending_retry": true
-  },
-  {
-    "timestamp": "2026-12-26T18:34:25.196223-03:00",
-    "timestamp_formatted": "26/12/2026 18:34 ART",
-    "entity_id": "mariva",
-    "entity_name": "Mariva Asset Management",
-    "url": "https://marivaassetmanagement.com.ar/",
-    "event": "SITIO_NO_DISPONIBLE",
-    "details": "Error de conexión: <urlopen error [Errno -2] Name or service not know. Programado para reintento en el próximo turno.",
-    "pending_retry": true
-  },
-  {
-    "timestamp": "2026-12-27T00:35:46.652300-03:00",
-    "timestamp_formatted": "27/12/2026 00:35 ART",
-    "entity_id": "cocos",
-    "entity_name": "Cocos",
-    "url": "https://www.cocos.capital/",
-    "event": "OFERTA_ACTUALIZADA",
-    "details": "Modificación detectada en el contenido web.",
-    "previous_hash": "1de9de072f82",
-    "new_hash": "8a2590f1d655"
-  },
-  {
-    "timestamp": "2026-12-27T00:35:46.652300-03:00",
-    "timestamp_formatted": "27/12/2026 00:35 ART",
-    "entity_id": "balanz",
-    "entity_name": "Balanz",
-    "url": "https://balanz.com/corporativo/",
-    "event": "SITIO_NO_DISPONIBLE",
-    "details": "Error de conexión: HTTPError 400. Programado para reintento en el próximo turno.",
-    "pending_retry": true
-  },
-  {
-    "timestamp": "2026-12-27T00:35:46.652300-03:00",
-    "timestamp_formatted": "27/12/2026 00:35 ART",
-    "entity_id": "bancodelsol",
-    "entity_name": "Banco del Sol",
-    "url": "https://bancodelsol.com/empresas",
-    "event": "SITIO_NO_DISPONIBLE",
-    "details": "Error de conexión: HTTPError 403. Programado para reintento en el próximo turno.",
-    "pending_retry": true
-  },
-  {
-    "timestamp": "2026-12-27T00:35:46.652300-03:00",
-    "timestamp_formatted": "27/12/2026 00:35 ART",
-    "entity_id": "bbva",
-    "entity_name": "BBVA",
-    "url": "https://www.bbva.com.ar/empresas.html",
-    "event": "SITIO_NO_DISPONIBLE",
-    "details": "Error de conexión: HTTPError 403. Programado para reintento en el próximo turno.",
-    "pending_retry": true
-  },
-  {
-    "timestamp": "2026-12-27T00:35:46.652300-03:00",
-    "timestamp_formatted": "27/12/2026 00:35 ART",
-    "entity_id": "provincia",
-    "entity_name": "Banco Provincia",
-    "url": "https://www.bancoprovincia.com.ar/",
-    "event": "OFERTA_ACTUALIZADA",
-    "details": "Modificación detectada en el contenido web.",
-    "previous_hash": "442462323681",
-    "new_hash": "e6b5e4f94ff2"
-  },
-  {
-    "timestamp": "2026-12-27T00:35:46.652300-03:00",
-    "timestamp_formatted": "27/12/2026 00:35 ART",
-    "entity_id": "macro",
-    "entity_name": "Banco Macro",
-    "url": "https://www.macro.com.ar/empresas",
-    "event": "OFERTA_ACTUALIZADA",
-    "details": "Modificación detectada en el contenido web.",
-    "previous_hash": "86cd50ef2999",
-    "new_hash": "7b25a1a4faf1"
-  },
-  {
     "timestamp": "2026-12-27T00:35:46.652300-03:00",
     "timestamp_formatted": "27/12/2026 00:35 ART",
     "entity_id": "patagonia",
@@ -2055,5 +1869,193 @@
     "event": "SITIO_NO_DISPONIBLE",
     "details": "Error de conexión: <urlopen error [Errno -2] Name or service not know. Programado para reintento en el próximo turno.",
     "pending_retry": true
+  },
+  {
+    "timestamp": "2026-12-30T16:11:16.064196-03:00",
+    "timestamp_formatted": "30/12/2026 16:11 ART",
+    "entity_id": "cocos",
+    "entity_name": "Cocos",
+    "url": "https://www.cocos.capital/",
+    "event": "OFERTA_ACTUALIZADA",
+    "details": "Modificación detectada en el contenido web.",
+    "previous_hash": "de695c540b1c",
+    "new_hash": "afae7d57921b"
+  },
+  {
+    "timestamp": "2026-12-30T16:11:16.064196-03:00",
+    "timestamp_formatted": "30/12/2026 16:11 ART",
+    "entity_id": "balanz",
+    "entity_name": "Balanz",
+    "url": "https://balanz.com/corporativo/",
+    "event": "SITIO_NO_DISPONIBLE",
+    "details": "Error de conexión: HTTPError 400. Programado para reintento en el próximo turno.",
+    "pending_retry": true
+  },
+  {
+    "timestamp": "2026-12-30T16:11:16.064196-03:00",
+    "timestamp_formatted": "30/12/2026 16:11 ART",
+    "entity_id": "bancodelsol",
+    "entity_name": "Banco del Sol",
+    "url": "https://bancodelsol.com/empresas",
+    "event": "SITIO_NO_DISPONIBLE",
+    "details": "Error de conexión: HTTPError 403. Programado para reintento en el próximo turno.",
+    "pending_retry": true
+  },
+  {
+    "timestamp": "2026-12-30T16:11:16.064196-03:00",
+    "timestamp_formatted": "30/12/2026 16:11 ART",
+    "entity_id": "bbva",
+    "entity_name": "BBVA",
+    "url": "https://www.bbva.com.ar/empresas.html",
+    "event": "SITIO_NO_DISPONIBLE",
+    "details": "Error de conexión: HTTPError 403. Programado para reintento en el próximo turno.",
+    "pending_retry": true
+  },
+  {
+    "timestamp": "2026-12-30T16:11:16.064196-03:00",
+    "timestamp_formatted": "30/12/2026 16:11 ART",
+    "entity_id": "nacion",
+    "entity_name": "Banco Nación",
+    "url": "https://www.bna.com.ar/Empresas",
+    "event": "OFERTA_ACTUALIZADA",
+    "details": "Modificación detectada en el contenido web.",
+    "previous_hash": "7c6a9e610b71",
+    "new_hash": "f1cc64ecdefa"
+  },
+  {
+    "timestamp": "2026-12-30T16:11:16.064196-03:00",
+    "timestamp_formatted": "30/12/2026 16:11 ART",
+    "entity_id": "macro",
+    "entity_name": "Banco Macro",
+    "url": "https://www.macro.com.ar/empresas",
+    "event": "OFERTA_ACTUALIZADA",
+    "details": "Modificación detectada en el contenido web.",
+    "previous_hash": "18f4a3009da9",
+    "new_hash": "6260741b349a"
+  },
+  {
+    "timestamp": "2026-12-30T16:11:16.064196-03:00",
+    "timestamp_formatted": "30/12/2026 16:11 ART",
+    "entity_id": "patagonia",
+    "entity_name": "Banco Patagonia",
+    "url": "https://www.lombardfondos.com.ar/",
+    "event": "SITIO_NO_DISPONIBLE",
+    "details": "Error de conexión: <urlopen error [Errno -2] Name or service not know. Programado para reintento en el próximo turno.",
+    "pending_retry": true
+  },
+  {
+    "timestamp": "2026-12-30T16:11:16.064196-03:00",
+    "timestamp_formatted": "30/12/2026 16:11 ART",
+    "entity_id": "icbc",
+    "entity_name": "ICBC",
+    "url": "https://www.icbc.com.ar/empresas",
+    "event": "OFERTA_ACTUALIZADA",
+    "details": "Modificación detectada en el contenido web.",
+    "previous_hash": "071a903c5975",
+    "new_hash": "1dc4d615f494"
+  },
+  {
+    "timestamp": "2026-12-30T16:11:16.064196-03:00",
+    "timestamp_formatted": "30/12/2026 16:11 ART",
+    "entity_id": "toronto",
+    "entity_name": "Toronto Trust",
+    "url": "https://www.torontotrust.com.ar/fondos",
+    "event": "SITIO_NO_DISPONIBLE",
+    "details": "Error de conexión: <urlopen error timed out>. Programado para reintento en el próximo turno.",
+    "pending_retry": true
+  },
+  {
+    "timestamp": "2026-12-30T16:11:16.064196-03:00",
+    "timestamp_formatted": "30/12/2026 16:11 ART",
+    "entity_id": "consultatio",
+    "entity_name": "Consultatio / One 618",
+    "url": "https://www.consultatioasset.com.ar/",
+    "event": "OFERTA_ACTUALIZADA",
+    "details": "Modificación detectada en el contenido web.",
+    "previous_hash": "3320ad8457ec",
+    "new_hash": "4d7a601b64a7"
+  },
+  {
+    "timestamp": "2026-12-30T16:11:16.064196-03:00",
+    "timestamp_formatted": "30/12/2026 16:11 ART",
+    "entity_id": "coinag",
+    "entity_name": "Banco Coinag",
+    "url": "https://www.bancocoinag.com/empresas",
+    "event": "SITIO_NO_DISPONIBLE",
+    "details": "Error de conexión: HTTPError 403. Programado para reintento en el próximo turno.",
+    "pending_retry": true
+  },
+  {
+    "timestamp": "2026-12-30T16:11:16.064196-03:00",
+    "timestamp_formatted": "30/12/2026 16:11 ART",
+    "entity_id": "santander",
+    "entity_name": "Banco Santander",
+    "url": "https://www.santanderassetmanagement.com.ar/",
+    "event": "SITIO_NO_DISPONIBLE",
+    "details": "Error de conexión: <urlopen error [Errno -2] Name or service not know. Programado para reintento en el próximo turno.",
+    "pending_retry": true
+  },
+  {
+    "timestamp": "2026-12-30T16:11:16.064196-03:00",
+    "timestamp_formatted": "30/12/2026 16:11 ART",
+    "entity_id": "iol",
+    "entity_name": "IOL InvertirOnline",
+    "url": "https://invertironline.com/",
+    "event": "OFERTA_ACTUALIZADA",
+    "details": "Modificación detectada en el contenido web.",
+    "previous_hash": "5ef76b5f3bec",
+    "new_hash": "953b4599c023"
+  },
+  {
+    "timestamp": "2026-12-30T16:11:16.064196-03:00",
+    "timestamp_formatted": "30/12/2026 16:11 ART",
+    "entity_id": "ppi",
+    "entity_name": "PPI",
+    "url": "https://www.portfoliopersonal.com/",
+    "event": "OFERTA_ACTUALIZADA",
+    "details": "Modificación detectada en el contenido web.",
+    "previous_hash": "5b5647b875cb",
+    "new_hash": "25bef7a17a4f"
+  },
+  {
+    "timestamp": "2026-12-30T16:11:16.064196-03:00",
+    "timestamp_formatted": "30/12/2026 16:11 ART",
+    "entity_id": "sbs",
+    "entity_name": "SBS Fondos",
+    "url": "https://sbsfondos.com/",
+    "event": "SITIO_NO_DISPONIBLE",
+    "details": "Error de conexión: HTTPError 403. Programado para reintento en el próximo turno.",
+    "pending_retry": true
+  },
+  {
+    "timestamp": "2026-12-30T16:11:16.064196-03:00",
+    "timestamp_formatted": "30/12/2026 16:11 ART",
+    "entity_id": "adcap",
+    "entity_name": "Adcap Asset Management",
+    "url": "https://adcapassetmanagement.com.ar/",
+    "event": "SITIO_NO_DISPONIBLE",
+    "details": "Error de conexión: <urlopen error [Errno -2] Name or service not know. Programado para reintento en el próximo turno.",
+    "pending_retry": true
+  },
+  {
+    "timestamp": "2026-12-30T16:11:16.064196-03:00",
+    "timestamp_formatted": "30/12/2026 16:11 ART",
+    "entity_id": "mariva",
+    "entity_name": "Mariva Asset Management",
+    "url": "https://marivaassetmanagement.com.ar/",
+    "event": "SITIO_NO_DISPONIBLE",
+    "details": "Error de conexión: <urlopen error [Errno -2] Name or service not know. Programado para reintento en el próximo turno.",
+    "pending_retry": true
+  },
+  {
+    "timestamp": "2026-12-30T16:11:16.064196-03:00",
+    "timestamp_formatted": "30/12/2026 16:11 ART",
+    "entity_id": "bancor",
+    "entity_name": "Bancor",
+    "url": "https://www.bancor.com.ar/",
+    "event": "OFERTA_ACTUALIZADA",
+    "details": "Modificación detectada en el contenido web.",
+    "previous_hash": "d72db7c334cc",
+    "new_hash": "40f9b0c38faa"
   }
 ]
